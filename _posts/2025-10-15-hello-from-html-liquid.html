@@ -1,0 +1,12 @@
+---
+layout: base
+title: "Hello from HTML + Liquid"
+description: "A first post written in pure HTML using Liquid variables"
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="post-meta">Published {{ page.date | date: "%b %d, %Y" }}</p>
+  <p>This post is written in <strong>HTML</strong>, not Markdown. Jekyll still processes it because it has the front matter at the top.</p>
+  <pre><code>&lt;h1&gt;This is raw HTML code&lt;/h1&gt;</code></pre>
+  <p>You can also access site variables like the site title: <em>{{ site.title }}</em>.</p>
+</article>

@@ -1,0 +1,3 @@
+title: "Power Platform 1919 — HTML Blog"
+description: "A simple blog built with HTML + Liquid on GitHub Pages"
+permalink: /:year/:month/:day/:title/

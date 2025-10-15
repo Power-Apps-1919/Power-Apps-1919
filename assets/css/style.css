@@ -1,1 +1,71 @@
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#222;}header,footer{background:#f4f6f8;padding:1rem;}header a{text-decoration:none;color:inherit}.container{max-width:900px;margin:0 auto;padding:1rem}nav a{margin-right:1rem}.post-list li{margin:.5rem 0}.post-meta{color:#666;font-size:.9rem}hr{border:none;border-top:1px solid #e5e7eb;margin:1.5rem 0}pre{background:#111;color:#eee;padding:1rem;overflow:auto}code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}a{color:#0b69c7}
+:root{
+  --bg:#0b1020;
+  --card:#121833;
+  --ink:#e6ecff;
+  --muted:#a9b3d1;
+  --accent:#4aa4ff;
+  --accent-2:#7c4dff;
+  --ring:#3b82f6;
+  --radius:16px;
+  --shadow:0 10px 25px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(124,77,255,.25), transparent 40%),
+              radial-gradient(1000px 500px at 120% 10%, rgba(74,164,255,.25), transparent 45%),
+              var(--bg);
+  color:var(--ink);
+  line-height:1.6;
+}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:980px; margin:0 auto; padding:24px}
+header.site{
+  position:sticky; top:0; z-index:10;
+  backdrop-filter: blur(10px);
+  background: rgba(9,13,28,.6);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.brand{display:flex; align-items:center; gap:12px; margin:0}
+.brand .dot{width:10px; height:10px; background:linear-gradient(45deg,var(--accent),var(--accent-2)); border-radius:50%; box-shadow:0 0 20px rgba(74,164,255,.8)}
+nav a{margin-right:14px; padding:8px 10px; border-radius:10px}
+nav a:hover{background: rgba(255,255,255,.06)}
+main{display:block; padding-top:10px}
+.footer{opacity:.85; border-top:1px solid rgba(255,255,255,.08)}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:18px}
+.card{
+  background:linear-gradient( to bottom right, rgba(255,255,255,.06), rgba(255,255,255,.03) );
+  border:1px solid rgba(255,255,255,.08);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding:18px;
+  transition:.2s transform ease;
+}
+.card:hover{ transform: translateY(-2px) }
+.card h3{margin:6px 0 6px}
+.meta{color:var(--muted); font-size:.9rem}
+.prose h1{font-size:2rem; margin:.6rem 0}
+.prose h2{font-size:1.5rem; margin:1rem 0 .5rem}
+.prose p, .prose li{color:var(--ink)}
+.prose pre{background:#0b0f1f; border:1px solid rgba(255,255,255,.08); padding:14px; border-radius:12px; overflow:auto}
+.prose code{font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace}
+.button{
+  display:inline-block; padding:10px 14px; border-radius:12px;
+  background: linear-gradient(45deg, var(--accent), var(--accent-2));
+  color:white; font-weight:600; box-shadow: var(--shadow);
+}
+.kicker{letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-size:.8rem}
+hr{border:none; border-top:1px solid rgba(255,255,255,.08); margin:20px 0}
+.alert{background:#241e36; border:1px solid rgba(255,255,255,.12); padding:12px; border-radius:12px}
+/* simple code highlight colors */
+.highlight .k, .highlight .kd, .highlight .kn { color:#ffcc66 }
+.highlight .nf, .highlight .nx { color:#7cdfff }
+.highlight .s, .highlight .s2 { color:#79f29d }
+.highlight .o, .highlight .p { color:#e6ecff }
+@media (max-width:560px){
+  .container{padding:16px}
+  nav a{margin-right:8px}
+}

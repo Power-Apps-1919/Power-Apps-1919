@@ -1,12 +1,13 @@
 ---
 layout: base
 title: "Hello from HTML + Liquid"
-description: "A first post written in pure HTML using Liquid variables"
+description: "A first post, with a nicer UI"
 ---
-<article>
+<article class="prose">
   <h1>{{ page.title }}</h1>
-  <p class="post-meta">Published {{ page.date | date: "%b %d, %Y" }}</p>
-  <p>This post is written in <strong>HTML</strong>, not Markdown. Jekyll still processes it because it has the front matter at the top.</p>
-  <pre><code>&lt;h1&gt;This is raw HTML code&lt;/h1&gt;</code></pre>
-  <p>You can also access site variables like the site title: <em>{{ site.title }}</em>.</p>
+  <p class="meta">Published {{ page.date | date: "%b %d, %Y" }}</p>
+  <p>This post is written in <strong>HTML</strong>. Liquid lets us print variables like <code>{{ '{{ site.title }}' }}</code> and <code>{{ '{{ page.title }}' }}</code>.</p>
+  <pre><code>// Sample code block
+const greet = (username) => `Hello, ${'{'}username{'}'}!`;
+</code></pre>
 </article>

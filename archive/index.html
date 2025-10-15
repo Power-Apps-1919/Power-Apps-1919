@@ -1,0 +1,22 @@
+---
+layout: base
+title: Archive
+description: "All posts by year"
+---
+<section class="prose">
+  <h1>Archive</h1>
+  <p class="meta">All posts grouped by year.</p>
+</section>
+<hr>
+{% assign years = site.posts | map: "date" | map: "year" | uniq %}
+{% for y in years %}
+  <h2>{{ y }}</h2>
+  <div class="grid">
+    {% for post in site.posts %}
+      {% if post.date | date: "%Y" == y %}
+        {% include post_card.html %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  <hr>
+{% endfor %}
